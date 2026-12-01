@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "cypress": "^16.2.1",
+    "cypress": "^16.4.0",
     "cypress-terminal-report": "^7.4.0",
     "eslint-plugin-cypress": "^7.0.2"
   },
