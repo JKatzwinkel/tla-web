@@ -2,7 +2,7 @@
   "devDependencies": {
     "cypress": "^16.7.0",
     "cypress-terminal-report": "^7.5.0",
-    "eslint-plugin-cypress": "^7.0.2"
+    "eslint-plugin-cypress": "^7.3.0"
   },
   "scripts": {
     "cy": "npx cypress run",
